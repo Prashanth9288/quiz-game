@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-console-bg: #1e1e2e;
+  --color-console-text: #cdd6f4;
+  --color-console-accent: #f5c2e7;
+  --font-console: "Courier New", Courier, monospace;
+}
